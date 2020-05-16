@@ -9,3 +9,4 @@ Welcome to the Clash Of Clans wiki!
 # Test Naming Conventions
 * Aim for test names that describe behavior not implementation.
 * When a test fails, without reading a test code, one should understand what he/she broke.
+  * `This test tests [that|to] ...`
