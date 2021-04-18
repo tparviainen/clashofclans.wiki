@@ -14,6 +14,7 @@ Welcome to the Clash Of Clans wiki!
 # List of null properties
 The content of the `CheckedNullableTypes.txt` file:
 ```
+Clan:ChatLanguage, 18.4.2021, total 73
 Clan:Description, 9.10.2020, total 24
 Clan:Location, 9.10.2020, total 1, #JVVQ80JU=Not set
 Clan:MemberList, 9.10.2020, total 24
@@ -35,6 +36,7 @@ Player:LegendStatistics, 10.10.2020, total 525
 Player:Role, 10.10.2020, total 3
 Player:TownHallWeaponLevel, 10.10.2020, total 415
 PlayerAchievementProgress:CompletionInfo, 10.10.2020, total 800
+PlayerItemLevel:SuperTroopIsActive, 18.4.2021, total 833
 PlayerLegendStatistics:BestSeason, 10.10.2020, total 3, only bestVersusSeason data available (i.e. no legend achievements for main village)
 PlayerLegendStatistics:BestVersusSeason, 10.10.2020, total 245
 PlayerLegendStatistics:PreviousSeason, 10.10.2020, total 241
