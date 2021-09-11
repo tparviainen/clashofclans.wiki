@@ -2,6 +2,7 @@ Welcome to the Clash Of Clans wiki!
 
 # Contribution Instructions
 * General [instructions](https://github.com/dotnet/runtime/blob/master/CONTRIBUTING.md) for contributions to follow.
+* Follow [Gitflow Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow) for software development.
 
 # C# Coding Style
 * DO follow [C# coding style](https://github.com/dotnet/runtime/blob/master/docs/coding-guidelines/coding-style.md)
