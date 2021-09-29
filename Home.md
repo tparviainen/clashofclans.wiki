@@ -13,7 +13,7 @@ Welcome to the Clash Of Clans wiki!
   * `This test tests [that|to] ...`
 
 # List of null properties
-The content of the `CheckedNullableTypes.txt` file:
+Next is a list of model properties that might contains null values when received from Supercell API. Because of that the properties are defined nullable in the specific model. The content of the `CheckedNullableTypes.txt` file:
 ```
 Clan:ChatLanguage, 18.4.2021, total 73
 Clan:Description, 9.10.2020, total 24
@@ -22,6 +22,7 @@ Clan:MemberList, 9.10.2020, total 24
 Clan:WarLosses, 9.10.2020, total 45
 Clan:WarTies, 9.10.2020, total 45
 ClanVersusRanking:ClanPoints, 10.10.2020, total 1, is not in the response!
+ClanWarLogEntry:AttacksPerMember, 29.9.2021, total 15
 ClanWarLogEntry:Result, 9.10.2020, total 25
 ClanWarMember:Attacks, 9.10.2020, total 552
 ClanWarMember:BestOpponentAttack, 9.10.2020, total 568
