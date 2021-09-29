@@ -22,6 +22,7 @@ Clan:MemberList, 9.10.2020, total 24
 Clan:WarLosses, 9.10.2020, total 45
 Clan:WarTies, 9.10.2020, total 45
 ClanVersusRanking:ClanPoints, 10.10.2020, total 1, is not in the response!
+ClanWar:AttacksPerMember, 29.9.2021, total 4
 ClanWarLogEntry:AttacksPerMember, 29.9.2021, total 15
 ClanWarLogEntry:Result, 9.10.2020, total 25
 ClanWarMember:Attacks, 9.10.2020, total 552
