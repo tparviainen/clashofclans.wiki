@@ -37,6 +37,7 @@ Player:League, 10.10.2020, total 281
 Player:LegendStatistics, 10.10.2020, total 525
 Player:Role, 10.10.2020, total 3
 Player:TownHallWeaponLevel, 10.10.2020, total 415
+Player:WarPreference, 29.9.2021, total 16
 PlayerAchievementProgress:CompletionInfo, 10.10.2020, total 800
 PlayerItemLevel:SuperTroopIsActive, 18.4.2021, total 833
 PlayerLegendStatistics:BestSeason, 10.10.2020, total 3, only bestVersusSeason data available (i.e. no legend achievements for main village)
