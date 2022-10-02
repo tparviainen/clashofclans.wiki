@@ -15,46 +15,47 @@ Welcome to the Clash Of Clans wiki!
 # List of null properties
 Next is a list of model properties that might contains null values when received from Supercell API. Because of that the properties are defined nullable in the specific model. The content of the `CheckedNullableTypes.txt` file:
 ```
-Clan:ChatLanguage, 18.4.2021, total 73
-Clan:Description, 9.10.2020, total 24
-Clan:Location, 9.10.2020, total 1, #JVVQ80JU=Not set
-Clan:MemberList, 9.10.2020, total 24
-Clan:WarLosses, 9.10.2020, total 45
-Clan:WarTies, 9.10.2020, total 45
-ClanVersusRanking:ClanPoints, 10.10.2020, total 1, is not in the response!
-ClanWar:AttacksPerMember, 29.9.2021, total 4
-ClanWarLogEntry:AttacksPerMember, 29.9.2021, total 15
-ClanWarLogEntry:Result, 9.10.2020, total 25
-ClanWarMember:Attacks, 9.10.2020, total 552
-ClanWarMember:BestOpponentAttack, 9.10.2020, total 568
-Cursors:After, 9.10.2020, total 57
-Cursors:Before, 9.10.2020, total 68
-LegendLeagueTournamentSeasonResult:Id, 9.10.2020, total 281
-LegendLeagueTournamentSeasonResult:Rank, 9.10.2020, total 248
-Location:CountryCode, 9.10.2020, total 11
-Player:BuilderHallLevel, 10.10.2020, total 11
-Player:Clan, 10.10.2020, total 3
-Player:League, 10.10.2020, total 281
-Player:LegendStatistics, 10.10.2020, total 525
-Player:Role, 10.10.2020, total 3
-Player:TownHallWeaponLevel, 10.10.2020, total 415
-Player:WarPreference, 29.9.2021, total 16
-PlayerAchievementProgress:CompletionInfo, 10.10.2020, total 800
-PlayerItemLevel:SuperTroopIsActive, 18.4.2021, total 833
-PlayerLegendStatistics:BestSeason, 10.10.2020, total 3, only bestVersusSeason data available (i.e. no legend achievements for main village)
-PlayerLegendStatistics:BestVersusSeason, 10.10.2020, total 245
-PlayerLegendStatistics:PreviousSeason, 10.10.2020, total 241
-PlayerLegendStatistics:PreviousVersusSeason, 10.10.2020, total 279
-PlayerRanking:Clan, 10.10.2020, total 1
-PlayerRanking:League, 10.10.2020, total 2, /leagues/29000022/seasons/2020-07?limit=5 - request contains league info thus empty in reply
-PlayerRanking:PreviousRank, 10.10.2020, total 2
-PlayerVersusRanking:Clan, 10.10.2020, total 1, player is clanless
-UrlContainer:Large, 9.10.2020, total 701
-UrlContainer:Medium, 9.10.2020, total 68
-UrlContainer:Tiny, 9.10.2020, total 1556
-WarClan:Attacks, 10.10.2020, total 20
-WarClan:ExpEarned, 10.10.2020, total 42
-WarClan:Members, 10.10.2020, total 38
-WarClan:Name, 10.10.2020, total 38
-WarClan:Tag, 10.10.2020, total 38
+Clan:ChatLanguage, 2.10.2022, total 41
+Clan:ClanCapital, 2.10.2022, total 24
+Clan:Description, 2.10.2022, total 24
+Clan:Location, 2.10.2022, total 1
+Clan:MemberList, 2.10.2022, total 24
+Clan:WarLosses, 2.10.2022, total 47
+Clan:WarTies, 2.10.2022, total 47
+ClanVersusRanking:ClanPoints, 2.10.2022, total 1
+ClanWar:AttacksPerMember, 2.10.2022, total 19
+ClanWarLogEntry:AttacksPerMember, 2.10.2022, total 9
+ClanWarLogEntry:Result, 2.10.2022, total 25
+ClanWarMember:Attacks, 2.10.2022, total 137
+ClanWarMember:BestOpponentAttack, 2.10.2022, total 133
+Cursors:After, 2.10.2022, total 57
+Cursors:Before, 2.10.2022, total 68
+LegendLeagueTournamentSeasonResult:Id, 2.10.2022, total 322
+LegendLeagueTournamentSeasonResult:Rank, 2.10.2022, total 268
+Location:CountryCode, 2.10.2022, total 25
+Player:BuilderHallLevel, 2.10.2022, total 7
+Player:Clan, 2.10.2022, total 6
+Player:League, 2.10.2022, total 431
+Player:LegendStatistics, 2.10.2022, total 501
+Player:Role, 2.10.2022, total 6
+Player:TownHallWeaponLevel, 2.10.2022, total 291
+Player:WarPreference, 2.10.2022, total 6
+PlayerAchievementProgress:CompletionInfo, 2.10.2022, total 823
+PlayerItemLevel:SuperTroopIsActive, 2.10.2022, total 823
+PlayerLegendStatistics:BestSeason, 2.10.2022, total 7
+PlayerLegendStatistics:BestVersusSeason, 2.10.2022, total 261
+PlayerLegendStatistics:PreviousSeason, 2.10.2022, total 265
+PlayerLegendStatistics:PreviousVersusSeason, 2.10.2022, total 318
+PlayerRanking:Clan, 2.10.2022, total 1
+PlayerRanking:League, 2.10.2022, total 2
+PlayerRanking:PreviousRank, 2.10.2022, total 2
+PlayerVersusRanking:Clan, 2.10.2022, total 1 (player is clanless)
+UrlContainer:Large, 2.10.2022, total 796
+UrlContainer:Medium, 2.10.2022, total 71
+UrlContainer:Tiny, 2.10.2022, total 1113
+WarClan:Attacks, 2.10.2022, total 27
+WarClan:ExpEarned, 2.10.2022, total 55
+WarClan:Members, 2.10.2022, total 46
+WarClan:Name, 2.10.2022, total 45
+WarClan:Tag, 2.10.2022, total 45
 ```
