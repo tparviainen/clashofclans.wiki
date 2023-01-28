@@ -22,6 +22,9 @@ Clan:Location, 2.10.2022, total 1
 Clan:MemberList, 2.10.2022, total 24
 Clan:WarLosses, 2.10.2022, total 47
 Clan:WarTies, 2.10.2022, total 47
+ClanCapitalRaidSeason:Members, 28.1.2023, total 50
+ClanCapitalRaidSeasonDistrict:Attacks, 28.1.2023, total 50
+ClanMember:PlayerHouse, 28.1.2023, total 69
 ClanVersusRanking:ClanPoints, 2.10.2022, total 1
 ClanWar:AttacksPerMember, 2.10.2022, total 19
 ClanWarLogEntry:AttacksPerMember, 2.10.2022, total 9
@@ -37,6 +40,7 @@ Player:BuilderHallLevel, 2.10.2022, total 7
 Player:Clan, 2.10.2022, total 6
 Player:League, 2.10.2022, total 431
 Player:LegendStatistics, 2.10.2022, total 501
+Player:PlayerHouse, 28.1.2023, total 477
 Player:Role, 2.10.2022, total 6
 Player:TownHallWeaponLevel, 2.10.2022, total 291
 Player:WarPreference, 2.10.2022, total 6
